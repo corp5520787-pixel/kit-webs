@@ -1,0 +1,25 @@
+<!-- pagina
+titulo: ¡Gracias! Recibimos tus datos · {{nombre}}
+descripcion: Recibimos tu mensaje y te contestamos muy pronto.
+indexar: no
+-->
+<!doctype html>
+<html lang="{{idioma}}" data-estilo="{{marca.estilo}}">
+<head>
+<!-- incluir: cabeza -->
+<link rel="stylesheet" href="estilos/sitio.css">
+</head>
+<body data-gracias>
+<!-- incluir: barra -->
+<main id="contenido" class="seccion pagina-corta">
+  <div class="contenedor angosto">
+    <p class="antetitulo">Listo</p>
+    <h1>¡Gracias! Ya tenemos tus datos.</h1>
+    <p class="bajada centrado">PENDIENTE · qué pasa ahora y en cuánto tiempo contestas.</p>
+    <div class="botones"><a class="boton boton-whatsapp boton-grande" href="{{whatsapp_link}}">Escríbenos por WhatsApp</a><a class="boton boton-secundario boton-grande" href="/">Volver al inicio</a></div>
+  </div>
+</main>
+<!-- incluir: pie -->
+<script src="js/sitio.js" defer></script>
+</body>
+</html>

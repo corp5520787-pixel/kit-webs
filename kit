@@ -1,0 +1,85 @@
+#!/bin/sh
+# kit — la puerta a las herramientas del kit en Mac y Linux. La llama ./kit.cmd (que funciona igual en Windows).
+#
+#   ./kit.cmd <herramienta> [argumentos]        por ejemplo:  ./kit.cmd construir mi-sitio
+#
+# El alumno NO instala Node: la primera vez, este script baja el Node oficial de nodejs.org (versión fija),
+# revisa que su huella SHA-256 sea la publicada por Node y lo deja en .node/ dentro de esta carpeta.
+# Sin instalador, sin contraseña y sin tocar nada fuera del kit. Después, cada herramienta corre con ese Node.
+#
+# El candado (hook) NUNCA baja nada: si el motor no está listo, bloquea (sale con 2) en vez de dejar pasar.
+set -u
+NODE_VERSION="24.22.1"
+KIT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+NODE_DIR="$KIT_DIR/.node/v$NODE_VERSION"
+NODE_BIN="$NODE_DIR/bin/node"
+
+aviso() { printf '%s\n' "$*" >&2; }
+
+# Windows con Git Bash: lo resuelve la parte de Windows de kit.cmd.
+case "$(uname -s 2>/dev/null)" in
+  MINGW*|MSYS*|CYGWIN*) exec cmd //c "$(cygpath -w "$KIT_DIR/kit.cmd")" "$@" ;;
+esac
+
+plataforma() {
+  case "$(uname -s)" in Darwin) so=darwin ;; Linux) so=linux ;; *) aviso "Este sistema ($(uname -s)) no está soportado por el kit."; return 1 ;; esac
+  case "$(uname -m)" in arm64|aarch64) ar=arm64 ;; x86_64|amd64) ar=x64 ;; *) aviso "Este procesador ($(uname -m)) no está soportado por el kit."; return 1 ;; esac
+  echo "$so-$ar"
+}
+
+# Huellas SHA-256 publicadas por Node en https://nodejs.org/dist/v24.22.1/SHASUMS256.txt (copiadas el 29-oct-2026).
+# La 24.22.1 (21-oct-2026) corrige 10 fallas de seguridad de Node, entre ellas una que deja correr código a distancia.
+huella() {
+  case "$1" in
+    darwin-arm64) echo 89c682593d76cd44233fa53b1563264e7de9cbb189cad169135c5b4fadfbc0a7 ;;
+    darwin-x64)   echo d132557e7ee2b85af08b0c8c34338e65c6430f2238d01f727728ef42dc83b035 ;;
+    linux-x64)    echo eb6728e77c576a35162c122c45ccadf224d89ff00abc8dae46cc2897c6002d7c ;;
+    linux-arm64)  echo 33c37be234ba8bee041961047b19160f4d7d0f164e8e246f78bdd10feff148b3 ;;
+  esac
+}
+
+sha256() { if command -v shasum >/dev/null 2>&1; then shasum -a 256 "$1" | cut -d' ' -f1; else sha256sum "$1" | cut -d' ' -f1; fi; }
+
+CANDADO_DESCARGA="$KIT_DIR/.node-preparando"
+suelta() { rm -rf "$CANDADO_DESCARGA" "${tmp:-$KIT_DIR/.node/descarga-$$}"; }
+
+trae_node() {
+  pl=$(plataforma) || return 1
+  esperada=$(huella "$pl")
+  nombre="node-v$NODE_VERSION-$pl"
+  tmp="$KIT_DIR/.node/descarga-$$"
+  # Si otra herramienta lo está bajando en este momento, se espera a que termine. Un aviso de más de 10 minutos es de
+  # una descarga que se cortó: se ignora.
+  find "$CANDADO_DESCARGA" -maxdepth 0 -mmin +10 -exec rm -rf {} \; 2>/dev/null
+  if ! mkdir "$CANDADO_DESCARGA" 2>/dev/null; then
+    i=0; while [ -d "$CANDADO_DESCARGA" ] && [ $i -lt 180 ]; do sleep 1; i=$((i + 1)); done
+    [ -x "$NODE_BIN" ] && return 0
+    rm -rf "$CANDADO_DESCARGA"; mkdir "$CANDADO_DESCARGA" 2>/dev/null || return 1
+  fi
+  trap 'suelta' INT TERM HUP
+  mkdir -p "$tmp" || { suelta; return 1; }
+  aviso "Preparando el kit por primera vez: bajo su motor (Node $NODE_VERSION oficial, unos 50 MB). Solo pasa una vez."
+  if ! curl -fsSL --retry 3 --connect-timeout 20 -o "$tmp/node.tar.gz" "https://nodejs.org/dist/v$NODE_VERSION/$nombre.tar.gz"; then
+    aviso "No pude bajar el motor del kit. Revisa que haya internet y vuelve a intentar."; suelta; return 1
+  fi
+  if [ "$(sha256 "$tmp/node.tar.gz")" != "$esperada" ]; then
+    aviso "La descarga no es el archivo oficial de Node (su huella no coincide). No se usa."; suelta; return 1
+  fi
+  if ! tar -xzf "$tmp/node.tar.gz" -C "$tmp"; then aviso "No pude descomprimir el motor del kit."; suelta; return 1; fi
+  rm -rf "$NODE_DIR"
+  if ! mv "$tmp/$nombre" "$NODE_DIR"; then aviso "No pude dejar listo el motor del kit."; suelta; return 1; fi
+  suelta
+  trap - INT TERM HUP
+  [ -x "$NODE_BIN" ] || { aviso "El motor del kit no quedó listo."; return 1; }
+  aviso "Listo: el kit ya tiene su motor."
+}
+
+if [ ! -x "$NODE_BIN" ]; then
+  if [ "${1:-}" = "candado" ]; then
+    aviso "Candado del kit: el kit todavía no está preparado, así que no se puede revisar esta acción y NO se hizo."
+    aviso "Pídele al asistente: \"Empecemos\" (prepara el kit en un minuto) y vuelve a intentar."
+    exit 2
+  fi
+  trae_node || exit 1
+fi
+exec "$NODE_BIN" "$KIT_DIR/herramientas/lib/kit.mjs" "$@"

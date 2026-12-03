@@ -1,0 +1,25 @@
+<!-- pagina
+titulo: ¡Gracias! Ya tenemos tus datos · {{nombre}}
+descripcion: Recibimos tus datos y te escribimos por WhatsApp para agendar tu clase de prueba.
+indexar: no
+-->
+<!doctype html>
+<html lang="{{idioma}}" data-estilo="{{marca.estilo}}">
+<head>
+<!-- incluir: cabeza -->
+<link rel="stylesheet" href="estilos/sitio.css">
+</head>
+<body data-gracias>
+<!-- incluir: barra -->
+<main id="contenido" class="seccion pagina-corta">
+  <div class="contenedor angosto centrado">
+    <p class="antetitulo">Listo</p>
+    <h1>¡Gracias! Ya tenemos tus datos.</h1>
+    <p class="bajada">Te escribimos por WhatsApp en menos de dos horas (de 7 a 22 h) para agendar tu examen de nivel y tu clase de prueba.</p>
+    <div class="botones"><a class="boton boton-whatsapp boton-grande" href="{{whatsapp_link}}">Escríbenos ya</a><a class="boton boton-secundario boton-grande" href="/">Volver al inicio</a></div>
+  </div>
+</main>
+<!-- incluir: pie -->
+<script src="js/sitio.js" defer></script>
+</body>
+</html>

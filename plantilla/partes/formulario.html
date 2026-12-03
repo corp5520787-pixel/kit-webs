@@ -1,0 +1,24 @@
+<form class="formulario" data-formulario data-saludo="Hola, quiero informes. Estos son mis datos:" autocomplete="on">
+  <div class="campo">
+    <label for="f-nombre">Tu nombre</label>
+    <input id="f-nombre" name="nombre" type="text" autocomplete="name" required>
+    <span class="error" aria-live="polite"></span>
+  </div>
+  <div class="campo">
+    <label for="f-telefono">Tu WhatsApp (con lada)</label>
+    <input id="f-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+52 55 1234 5678">
+    <span class="error" aria-live="polite"></span>
+  </div>
+  <div class="campo">
+    <label for="f-mensaje">¿En qué te ayudamos?</label>
+    <textarea id="f-mensaje" name="mensaje" rows="4"></textarea>
+    <span class="error" aria-live="polite"></span>
+  </div>
+  <div class="trampa" data-trampa aria-hidden="true">
+    <label for="f-sitio">No llenes este campo</label>
+    <input id="f-sitio" name="sitio_web" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <p class="aviso-corto">{{legal.responsable}} usa tus datos solo para contestarte sobre lo que nos pides. Puedes pedir que dejemos de usarlos en cualquier momento. Lee el <a href="/aviso-de-privacidad">aviso de privacidad completo</a>.</p>
+  <div class="botones"><button class="boton boton-principal boton-grande" type="submit">{{llamado.texto}}</button></div>
+  <p class="estado-formulario" role="status" aria-live="polite"></p>
+</form>

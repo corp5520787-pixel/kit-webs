@@ -1,0 +1,95 @@
+{
+  "nombre": "Academia Puente",
+  "nombre_corto": "Puente",
+  "giro": "Escuela de inglés para adultos",
+  "frase": "Inglés que sí te atreves a hablar, en grupos de máximo 6.",
+  "descripcion": "Clases de inglés para adultos en grupos de máximo 6, en línea o en la Roma Norte, de 7 a 22 h. Tu primera clase es gratis: agéndala por WhatsApp.",
+  "dominio": "https://academiapuente.example",
+  "indexar": true,
+  "idioma": "es-MX",
+  "telefono": "+52 55 0000 0000",
+  "whatsapp": "5215500000000",
+  "mensaje_whatsapp": "Hola, quiero agendar mi clase de prueba gratis.",
+  "correo": "hola@academiapuente.example",
+  "direccion": {
+    "calle": "Calle Ficticia 45",
+    "colonia": "Roma Norte",
+    "ciudad": "Ciudad de México",
+    "estado": "CDMX",
+    "cp": "06700",
+    "pais": "MX"
+  },
+  "horario": [
+    {
+      "dias": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes"
+      ],
+      "abre": "07:00",
+      "cierra": "22:00"
+    },
+    {
+      "dias": [
+        "sábado"
+      ],
+      "abre": "09:00",
+      "cierra": "14:00"
+    }
+  ],
+  "redes": {},
+  "tipo_schema": "LocalBusiness",
+  "rango_precios": "$$",
+  "llamado": {
+    "texto": "Agenda tu clase gratis",
+    "enlace": "/#contacto"
+  },
+  "precios": {
+    "conversacion": "$890",
+    "esencial": "$1,490",
+    "intensivo": "$2,390"
+  },
+  "marca": {
+    "estilo": "claro",
+    "primario": "#4F2FE8",
+    "secundario": "#C2185B",
+    "tinta": "#15131F",
+    "fondo": "#FFFFFF",
+    "fuente_titulos": "Plus Jakarta Sans",
+    "fuente_texto": "Inter",
+    "logo": "imagenes/logo.svg",
+    "icono": "imagenes/logo.svg",
+    "imagen_social": "imagenes/social.svg"
+  },
+  "medicion": {
+    "pixel_meta": "",
+    "google_analytics": ""
+  },
+  "formulario": {
+    "destino": "whatsapp",
+    "webhook": ""
+  },
+  "legal": {
+    "responsable": "Academia Puente (negocio ficticio de ejemplo)",
+    "domicilio": "Calle Ficticia 45, Roma Norte, 06700 Ciudad de México, CDMX",
+    "correo_privacidad": "privacidad@academiapuente.example",
+    "actualizado": "8 de octubre de 2026"
+  },
+  "ubicacion": {
+    "lat": 19.419444,
+    "lng": -99.163056
+  },
+  "seo": {
+    "zona": "Ciudad de México",
+    "busquedas": [
+      "clases de inglés para adultos en CDMX",
+      "curso de inglés para el trabajo",
+      "inglés conversacional en la Roma"
+    ]
+  },
+  "google": {
+    "verificacion": "ejemplo-codigo-de-search-console-0000"
+  }
+}

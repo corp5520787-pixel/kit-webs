@@ -1,0 +1,42 @@
+<form class="formulario" data-formulario data-saludo="Hola, quiero agendar mi clase de prueba gratis. Estos son mis datos:" autocomplete="on">
+  <div class="campo">
+    <label for="f-nombre">Tu nombre</label>
+    <input id="f-nombre" name="nombre" type="text" autocomplete="name" required>
+    <span class="error" aria-live="polite"></span>
+  </div>
+  <div class="campo">
+    <label for="f-telefono">Tu WhatsApp (con lada)</label>
+    <input id="f-telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+52 55 1234 5678">
+    <span class="error" aria-live="polite"></span>
+  </div>
+  <div class="campo">
+    <label for="f-nivel">¿Qué tanto inglés sabes?</label>
+    <select id="f-nivel" name="nivel" required>
+      <option value="">Escoge una opción</option>
+      <option>Nada, empiezo desde cero</option>
+      <option>Lo básico</option>
+      <option>Me defiendo</option>
+      <option>Avanzado</option>
+      <option>No sé</option>
+    </select>
+    <span class="error" aria-live="polite"></span>
+  </div>
+  <div class="campo">
+    <label for="f-horario">¿Qué horario te acomoda?</label>
+    <select id="f-horario" name="horario">
+      <option value="">Escoge una opción</option>
+      <option>Mañana (7 a 12 h)</option>
+      <option>Tarde (12 a 18 h)</option>
+      <option>Noche (18 a 22 h)</option>
+      <option>Sábado</option>
+    </select>
+    <span class="error" aria-live="polite"></span>
+  </div>
+  <div class="trampa" data-trampa aria-hidden="true">
+    <label for="f-sitio">No llenes este campo</label>
+    <input id="f-sitio" name="sitio_web" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <p class="aviso-corto">{{legal.responsable}} usa tus datos solo para agendar tu clase y contestarte. Puedes pedir que dejemos de usarlos en cualquier momento. Lee el <a href="/aviso-de-privacidad">aviso de privacidad completo</a>.</p>
+  <div class="botones"><button class="boton boton-principal boton-grande" type="submit">Agendar mi clase gratis</button></div>
+  <p class="estado-formulario" role="status" aria-live="polite"></p>
+</form>

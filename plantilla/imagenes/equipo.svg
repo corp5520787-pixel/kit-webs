@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="1200" height="1000" rx="56" fill="#F3F1EE"/>
+  <rect x="40" y="40" width="1120" height="920" rx="40" fill="none" stroke="#B9B4AD" stroke-width="6" stroke-dasharray="22 18"/>
+  <circle cx="530" cy="360" r="74" fill="#E2DED8"/>
+  <path d="M396 560 C 396 470, 664 470, 664 560 Z" fill="#E2DED8"/>
+  <circle cx="690" cy="392" r="58" fill="#D6D1CA"/>
+  <path d="M590 560 C 594 488, 786 488, 790 560 Z" fill="#D6D1CA"/>
+  <text x="600" y="664" font-size="48" font-weight="800" fill="#6B655E" text-anchor="middle">Aquí va una foto real de tu equipo</text>
+  <text x="600" y="724" font-size="30" font-weight="600" fill="#8A847C" text-anchor="middle">o de tu lugar. Ponla en imagenes/ y cambia esta referencia</text>
+</svg>

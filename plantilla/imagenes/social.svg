@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter, 'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#14141A"/>
+  <text x="90" y="300" font-size="84" font-weight="800" fill="#FFFFFF">El nombre de tu negocio</text>
+  <text x="90" y="390" font-size="40" font-weight="600" fill="#FFFFFF" opacity=".85">Lo que verá la gente al compartir tu sitio</text>
+</svg>

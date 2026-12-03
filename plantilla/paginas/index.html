@@ -1,0 +1,239 @@
+<!-- pagina
+titulo: PENDIENTE · Qué haces y dónde, en menos de 60 letras
+descripcion: PENDIENTE · Lo que verá la persona en Google: qué ofreces, a quién y por qué elegirte (entre 120 y 160 letras).
+-->
+<!doctype html>
+<html lang="{{idioma}}" data-estilo="{{marca.estilo}}">
+<head>
+<!-- incluir: cabeza -->
+<link rel="stylesheet" href="estilos/sitio.css">
+</head>
+<body>
+<!-- incluir: barra -->
+<main id="contenido">
+
+  <!-- LA PÁGINA QUE VENDE: las 10 secciones de Rod, en su orden (biblia, secciones 1 y 1b). Cada una responde lo que
+       el cliente piensa en ese momento. Antes de escribir, el brief: el deseo más fuerte, qué tanto sabe tu cliente,
+       qué ya escuchó, tu mecanismo, las pruebas reales, las objeciones, de dónde llega la gente y la única acción.
+       Una sección sin contenido verdadero se quita (sin testimonios no hay prueba); el orden se respeta.
+       UNA SOLA ACCIÓN: la de negocio.json → llamado. Todos los botones llevan a llamado.enlace; el texto del botón
+       puede cambiar ("Agenda tu cita", "Aparta tu lugar"), la acción no. -->
+
+  <!-- 1 · HERO · "¿Esto es para mí?"
+       Aquí se pasa más de la mitad del tiempo. Lo primero que ve tiene que coincidir con lo que lo trajo (el anuncio,
+       el post, la búsqueda). El titular: UN deseo, el más fuerte, dicho como resultado. Su único trabajo es que lean la
+       siguiente frase. La bajada dice para quién es. UN botón: la acción. Nada de "Bienvenidos". -->
+  <section class="portada">
+    <div class="contenedor portada-dentro">
+      <div>
+        <p class="antetitulo" data-aparece>PENDIENTE · para quién es, en 3 a 6 palabras</p>
+        <h1 data-palabras>PENDIENTE · el resultado que quiere tu cliente (un solo deseo)</h1>
+        <p class="bajada" data-aparece style="--retraso:120ms">PENDIENTE · para quién es y cómo lo logras, en una o dos líneas.</p>
+        <div class="botones" data-aparece style="--retraso:220ms">
+          <a class="boton boton-principal boton-grande" href="{{llamado.enlace}}">{{llamado.texto}}</a>
+        </div>
+        <p class="confianza" data-aparece style="--retraso:320ms"><span>PENDIENTE · dato de confianza 1</span><span>PENDIENTE · dato 2</span></p>
+      </div>
+      <div class="portada-visual" data-aparece style="--retraso:200ms">
+        <img src="imagenes/portada.svg" alt="PENDIENTE · describe la imagen principal" data-prioridad data-tamanos="(min-width: 960px) 46vw, 100vw">
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · EL PROBLEMA · "¿Me entienden?"
+       Las situaciones que vive tu cliente, con SUS palabras (las que el dueño le oye a su gente), no con las del
+       negocio. Que se reconozca. -->
+  <section class="seccion seccion-suave" id="problema">
+    <div class="contenedor rejilla-2">
+      <div class="encabezado-seccion" data-aparece>
+        <p class="antetitulo">¿Te suena?</p>
+        <h2>PENDIENTE · el problema dicho como lo diría tu cliente</h2>
+      </div>
+      <ul class="dolores" data-aparece style="--retraso:120ms">
+        <li>PENDIENTE · situación 1</li>
+        <li>PENDIENTE · situación 2</li>
+        <li>PENDIENTE · situación 3</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3 · EL MECANISMO · "¿Por qué esto sí funcionaría?"
+       Tu forma distinta de lograrlo, CON NOMBRE y REAL. Cuando todos prometen lo mismo, nadie les cree: esto es lo que
+       te hace creíble. Ejemplo (consultorio ficticio): "Diagnóstico Alba: antes de blanquear, revisamos tu esmalte con
+       escáner digital para que no te duela." Sale de lo que el negocio de verdad hace distinto: se pregunta, nunca se
+       inventa. Sus partes o pasos, de 2 a 4. -->
+  <section class="seccion" id="mecanismo">
+    <div class="contenedor">
+      <div class="escenario rejilla-2" data-aparece>
+        <div>
+          <p class="antetitulo">PENDIENTE · el nombre de tu método</p>
+          <h2>PENDIENTE · qué haces distinto y para qué, en una frase</h2>
+          <p class="bajada">PENDIENTE · por qué así sí funciona, en una o dos líneas.</p>
+        </div>
+        <ol class="pasos">
+          <li><h3>PENDIENTE · parte 1</h3><p>PENDIENTE · qué pasa y para qué le sirve.</p></li>
+          <li><h3>PENDIENTE · parte 2</h3><p>PENDIENTE · qué pasa y para qué le sirve.</p></li>
+          <li><h3>PENDIENTE · parte 3</h3><p>PENDIENTE · qué pasa y para qué le sirve.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · LOS BENEFICIOS · "¿Cómo cambia mi vida?"
+       Lo que gana, no lo que haces: vende lo que hace, no lo que es. Aquí van los deseos que no usaste en el titular.
+       De 3 a 6 tarjetas. Cada ícono, dibujado en SVG para ESE beneficio (nunca emojis: delatan a la IA; biblia 3b). -->
+  <section class="seccion" id="beneficios">
+    <div class="contenedor">
+      <div class="encabezado-seccion centrado" data-aparece>
+        <p class="antetitulo">PENDIENTE · lo que cambia, en 2 a 4 palabras</p>
+        <h2>PENDIENTE · cómo cambia su vida, en una frase</h2>
+      </div>
+      <div class="rejilla">
+        <article class="tarjeta" data-aparece><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-4.9"/></svg></div><h3>PENDIENTE · beneficio 1</h3><p>PENDIENTE · en qué se nota.</p></article>
+        <article class="tarjeta" data-aparece style="--retraso:100ms"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-4.9"/></svg></div><h3>PENDIENTE · beneficio 2</h3><p>PENDIENTE · en qué se nota.</p></article>
+        <article class="tarjeta" data-aparece style="--retraso:200ms"><div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.4 2.4 4.6-4.9"/></svg></div><h3>PENDIENTE · beneficio 3</h3><p>PENDIENTE · en qué se nota.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · LA PRUEBA · "¿Es cierto?"
+       Testimonios VERDADEROS con nombre y permiso, números verdaderos, logos de clientes reales. Si todavía no hay, se
+       quita esta sección: nunca se inventan. -->
+  <section class="seccion seccion-suave" id="prueba">
+    <div class="contenedor">
+      <div class="encabezado-seccion centrado" data-aparece>
+        <p class="antetitulo">Lo que dicen</p>
+        <h2>PENDIENTE · frase sobre tus clientes</h2>
+      </div>
+      <div class="rejilla">
+        <figure class="tarjeta testimonio" data-aparece>
+          <blockquote>PENDIENTE · lo que dijo, con sus palabras.</blockquote>
+          <figcaption><span class="avatar" aria-hidden="true">P</span><span><cite>PENDIENTE · nombre</cite><small>PENDIENTE · quién es</small></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · QUIÉNES SOMOS · "¿Puedo confiar en ellos?"
+       Humaniza tu marca: una foto REAL del dueño, del equipo o del lugar (en imagenes/), quién está detrás y por qué
+       empezó, y la dirección física. Si eres marca nueva vale todavía más: una cara real reemplaza la reputación que
+       aún no tienes. Sin foto real todavía, quita la foto y deja el texto: nunca una foto de banco haciéndose pasar por
+       tu equipo. Si el negocio es solo en línea, quita la dirección. -->
+  <section class="seccion" id="nosotros">
+    <div class="contenedor rejilla-2">
+      <div class="portada-visual" data-aparece>
+        <img src="imagenes/equipo.svg" alt="PENDIENTE · quién sale en la foto y dónde" data-tamanos="(min-width: 960px) 46vw, 100vw">
+      </div>
+      <div data-aparece style="--retraso:120ms">
+        <p class="antetitulo">Quiénes somos</p>
+        <h2>PENDIENTE · quién está detrás, en una frase</h2>
+        <p class="bajada">PENDIENTE · por qué empezó y qué lo hace distinto, con hechos (2 o 3 líneas).</p>
+        <ul class="datos-contacto">
+          <li><span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><a href="{{mapa_link}}">{{direccion_completa}}</a></li>
+          <li><span class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span><span>{{horario_texto}}</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · LAS OBJECIONES · "¿Y si me duele? ¿Y si es caro?"
+       Las 2 a 4 dudas que frenan la compra (pregúntale al dueño qué le dicen antes de comprar), contestadas de frente y
+       con hechos, no con adjetivos. Lo de logística (horarios, pagos, envíos) va en las preguntas frecuentes. -->
+  <section class="seccion seccion-suave" id="objeciones">
+    <div class="contenedor">
+      <div class="encabezado-seccion" data-aparece>
+        <p class="antetitulo">Antes de que lo preguntes</p>
+        <h2>PENDIENTE · la duda más grande, como la diría tu cliente</h2>
+      </div>
+      <ul class="objeciones" data-aparece style="--retraso:120ms">
+        <li><h3>PENDIENTE · ¿Y si…? (duda 1)</h3><p>PENDIENTE · la respuesta, con un hecho.</p></li>
+        <li><h3>PENDIENTE · ¿Y si…? (duda 2)</h3><p>PENDIENTE · la respuesta, con un hecho.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 8 · OFERTA Y GARANTÍA · "¿Qué me llevo y qué arriesgo?"
+       Qué incluye y qué NO, con el precio claro si se publica. Los precios van en negocio.json → precios (una sola
+       fuente). "El más elegido" solo si es cierto. Todos los botones, a la MISMA acción. La garantía solo si existe de
+       verdad, dicha en concreto: qué pasa si no le sirve. Si no hay garantía, quita ese bloque. -->
+  <section class="seccion" id="planes">
+    <div class="contenedor">
+      <div class="encabezado-seccion centrado" data-aparece>
+        <p class="antetitulo">Planes</p>
+        <h2>PENDIENTE · elige el tuyo</h2>
+      </div>
+      <div class="planes">
+        <article class="tarjeta plan" data-aparece>
+          <h3>PENDIENTE · plan 1</h3>
+          <p class="precio">PENDIENTE <small>al mes</small></p>
+          <ul><li>PENDIENTE · incluye</li></ul>
+          <a class="boton boton-secundario" href="{{llamado.enlace}}">Lo quiero</a>
+        </article>
+        <article class="tarjeta plan plan-destacado" data-aparece style="--retraso:100ms">
+          <span class="etiqueta-plan">El más elegido</span>
+          <h3>PENDIENTE · plan 2</h3>
+          <p class="precio">PENDIENTE <small>al mes</small></p>
+          <ul><li>PENDIENTE · incluye</li></ul>
+          <a class="boton boton-principal" href="{{llamado.enlace}}">Lo quiero</a>
+        </article>
+      </div>
+      <div class="tarjeta garantia" data-aparece>
+        <div class="icono"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5.5c0 4.4-3 8.1-7 9.5-4-1.4-7-5.1-7-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg></div>
+        <div><h3>PENDIENTE · tu garantía, con nombre</h3><p>PENDIENTE · qué pasa si no le sirve, en concreto.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · PREGUNTAS FRECUENTES · "¿Y qué pasa con…?"
+       Las que de verdad hace la gente: horarios, pagos, envíos, cancelar. Lo que no cupo en las objeciones. -->
+  <section class="seccion seccion-suave" id="preguntas">
+    <div class="contenedor">
+      <div class="encabezado-seccion centrado" data-aparece>
+        <p class="antetitulo">Preguntas frecuentes</p>
+        <h2>Lo que más nos preguntan</h2>
+      </div>
+      <div class="preguntas" data-aparece>
+        <details><summary>PENDIENTE · pregunta 1</summary><div><p>PENDIENTE · respuesta.</p></div></details>
+        <details><summary>PENDIENTE · pregunta 2</summary><div><p>PENDIENTE · respuesta.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 · CIERRE · "¿Qué hago ahora?"
+       La MISMA acción, una última vez, y qué pasa después (en cuánto contestas, qué sigue; el primer paso, fácil y sin
+       compromiso). Una sola acción: aquí nunca van juntos un botón de WhatsApp y el formulario. Deja solo la de tu
+       negocio:
+       · Formulario (cotizar, agendar): así como está, con llamado.enlace en "/#contacto". Llega a WhatsApp o a n8n
+         según negocio.json → formulario (skill formulario).
+       · WhatsApp: en negocio.json, llamado.enlace en "whatsapp" (el kit arma el enlace con tu número). Aquí, cambia la
+         tarjeta del formulario por un botón boton-principal boton-grande a llamado.enlace. Si de verdad hace falta,
+         agrega abajo el botón flotante (la parte whatsapp): es la misma acción.
+       · Pagar o agendar en otro lado (un link de pago, un calendario): ese enlace va en llamado.enlace y aquí, en vez
+         del formulario, el mismo botón. -->
+  <section class="seccion" id="contacto">
+    <div class="contenedor">
+      <div class="escenario rejilla-2" data-aparece>
+        <div>
+          <p class="antetitulo">PENDIENTE · lo que se lleva al dar el paso (por ejemplo, "Tu primera cita es gratis")</p>
+          <h2>PENDIENTE · el último empujón</h2>
+          <ol class="siguientes">
+            <li>PENDIENTE · paso 1: lo que hace ahora (fácil y sin compromiso)</li>
+            <li>PENDIENTE · paso 2: qué haces tú y en cuánto tiempo</li>
+            <li>PENDIENTE · paso 3: lo que obtiene</li>
+          </ol>
+        </div>
+        <div class="tarjeta">
+          <!-- incluir: formulario -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<!-- 11 · EL PIE LEGAL: contacto, dirección, horario y aviso de privacidad (partes/pie.html). -->
+<!-- incluir: pie -->
+<!-- WhatsApp flotante: solo si de verdad hace falta, y solo uno (biblia 1b). Va cuando la acción de la página ES
+     escribir por WhatsApp. Para ponerlo, incluye aquí la parte whatsapp. -->
+<script src="js/sitio.js" defer></script>
+</body>
+</html>

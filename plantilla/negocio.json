@@ -1,0 +1,79 @@
+{
+  "nombre": "PENDIENTE",
+  "nombre_corto": "PENDIENTE",
+  "giro": "PENDIENTE",
+  "frase": "PENDIENTE",
+  "descripcion": "PENDIENTE",
+  "dominio": "PENDIENTE",
+  "indexar": true,
+  "idioma": "es-MX",
+  "telefono": "PENDIENTE",
+  "whatsapp": "PENDIENTE",
+  "mensaje_whatsapp": "Hola, quiero información.",
+  "correo": "PENDIENTE",
+  "direccion": {
+    "calle": "PENDIENTE",
+    "colonia": "PENDIENTE",
+    "ciudad": "PENDIENTE",
+    "estado": "PENDIENTE",
+    "cp": "PENDIENTE",
+    "pais": "MX"
+  },
+  "horario": [
+    {
+      "dias": [
+        "lunes",
+        "martes",
+        "miércoles",
+        "jueves",
+        "viernes"
+      ],
+      "abre": "09:00",
+      "cierra": "18:00"
+    }
+  ],
+  "redes": {},
+  "tipo_schema": "LocalBusiness",
+  "llamado": {
+    "texto": "PENDIENTE",
+    "enlace": "/#contacto"
+  },
+  "marca": {
+    "estilo": "claro",
+    "primario": "#FF6B3D",
+    "secundario": "#7C3AED",
+    "tinta": "#14141A",
+    "fondo": "#FFFFFF",
+    "fuente_titulos": "Plus Jakarta Sans",
+    "fuente_texto": "Inter",
+    "logo": "imagenes/logo.svg",
+    "icono": "imagenes/logo.svg",
+    "imagen_social": "imagenes/social.svg"
+  },
+  "medicion": {
+    "pixel_meta": "",
+    "google_analytics": ""
+  },
+  "formulario": {
+    "destino": "whatsapp",
+    "webhook": ""
+  },
+  "legal": {
+    "responsable": "PENDIENTE",
+    "domicilio": "PENDIENTE",
+    "correo_privacidad": "",
+    "actualizado": "PENDIENTE"
+  },
+  "rango_precios": "",
+  "ubicacion": {
+    "lat": "",
+    "lng": ""
+  },
+  "seo": {
+    "zona": "",
+    "busquedas": []
+  },
+  "google": {
+    "verificacion": ""
+  }
+}

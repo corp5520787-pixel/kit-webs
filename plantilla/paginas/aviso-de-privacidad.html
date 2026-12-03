@@ -1,0 +1,60 @@
+<!-- pagina
+titulo: Aviso de privacidad · {{nombre}}
+descripcion: Cómo {{nombre}} cuida y usa los datos personales que nos compartes, y cómo ejercer tus derechos.
+-->
+<!--
+  PLANTILLA basada en el artículo 15 de la Ley Federal de Protección de Datos Personales en Posesión de los
+  Particulares (DOF 20-mar-2025). Trae los 6 elementos que pide la ley:
+    1. identidad y domicilio del responsable
+    2. datos que se recaban
+    3. para qué se usan
+    4. cómo limitar su uso
+    5. derechos ARCO
+    6. cómo se avisan los cambios
+  Es un punto de partida, NO asesoría legal: que la revise un abogado antes de publicarla.
+  Si el negocio está en otro país, se adapta a su ley.
+-->
+<!doctype html>
+<html lang="{{idioma}}" data-estilo="{{marca.estilo}}">
+<head>
+<!-- incluir: cabeza -->
+<link rel="stylesheet" href="estilos/sitio.css">
+</head>
+<body>
+<!-- incluir: barra -->
+<main id="contenido" class="seccion">
+  <article class="contenedor texto-largo">
+    <p class="antetitulo">Legal</p>
+    <h1>Aviso de privacidad</h1>
+    <p>Última actualización: {{legal.actualizado}}.</p>
+
+    <h2>1. Quién es responsable de tus datos</h2>
+    <p><strong>{{legal.responsable}}</strong>, con domicilio en {{legal.domicilio}}, es responsable del uso y protección de los datos personales que nos compartes en este sitio.</p>
+
+    <h2>2. Qué datos recabamos</h2>
+    <p>Cuando nos escribes por el formulario o por WhatsApp recabamos: tu nombre, tu número de teléfono o WhatsApp, tu correo (si nos lo das) y lo que nos cuentas en tu mensaje. <strong>No pedimos datos sensibles</strong> (como salud, religión u origen) ni datos financieros.</p>
+
+    <h2>3. Para qué los usamos</h2>
+    <p>Para lo que nos pediste: contestarte, darte la información, la cotización o la cita que solicitaste, y darle seguimiento.</p>
+    <p>Además, solo si no te opones, para avisarte de novedades y promociones. Puedes decirnos que no en cualquier momento (ver el punto 4) y eso no cambia la atención que te damos.</p>
+
+    <h2>4. Cómo limitar el uso de tus datos</h2>
+    <p>Escríbenos a <a href="mailto:{{legal.correo_privacidad}}">{{legal.correo_privacidad}}</a> y dinos qué uso quieres limitar. Te confirmaremos por ese mismo medio.</p>
+
+    <h2>5. Tus derechos ARCO</h2>
+    <p>Tienes derecho a <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong> si están mal, <strong>cancelarlos</strong> y <strong>oponerte</strong> a su uso. Para hacerlo, manda un correo a <a href="mailto:{{legal.correo_privacidad}}">{{legal.correo_privacidad}}</a> con tu nombre, el derecho que quieres ejercer, los datos a los que se refiere y un medio para contestarte. Te responderemos en los plazos que marca la ley.</p>
+
+    <h2>6. Con quién los compartimos</h2>
+    <p>No vendemos ni rentamos tus datos. Solo los usan quienes nos ayudan a operar (por ejemplo, el servicio de alojamiento del sitio y el de mensajería), con la misma obligación de cuidarlos, y las autoridades cuando la ley lo exige.</p>
+
+    <h2>7. Cookies y herramientas de medición</h2>
+    <p>{{medicion_texto}}</p>
+
+    <h2>8. Cambios a este aviso</h2>
+    <p>Si este aviso cambia, publicaremos la versión nueva en esta misma página con su fecha de actualización.</p>
+  </article>
+</main>
+<!-- incluir: pie -->
+<script src="js/sitio.js" defer></script>
+</body>
+</html>
